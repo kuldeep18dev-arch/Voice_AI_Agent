@@ -1,0 +1,8 @@
+openai-whisper
+sounddevice
+numpy
+torch
+torchaudio
+streamlit
+ollama
+faster-whisper
